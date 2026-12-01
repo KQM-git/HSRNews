@@ -468,6 +468,12 @@ To provide a better gaming experience, the Crew will constantly make adjustments
 
 ### Game Updates and Improvements Overview
 
+■2026/12/01
+
+- Fixes an issue in the "Currency Wars" gameplay where the Plot Armor effects of "Symbiotic Battlesuit" were abnormal under certain circumstances.
+
+- Fixes an issue in the "Pure Fiction" gameplay where the obtained star rating in certain stages displayed abnormally. This issue does not affect the actual star rating obtained.
+
 ■2026/11/25
 
 - Some in-game texts in certain languages have been adjusted, optimized, and fixed. These adjustments won't affect actual gameplay. Trailblazers can switch the game's language at Phone Screen - Settings - Language Settings. Details about the adjustments can also be viewed in the corresponding Notices.
