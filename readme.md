@@ -1,3 +1,27 @@
+# [Realm of the Strange Event: Cavern Relic Drop Rate Doubled For a Limited Time](archive/1454.md)
+## Realm of the Strange Event Details
+![Banner](https://sdk.hoyoverse.com/upload/ann/2026/07/29/aa1f4ee17c0746bd46a8693d44d95188_4093594952177495535_transformed.png)
+
+### Event Period
+
+2026/12/11 04:00:00 (server) - 2026/12/23 03:59:00 (global)
+
+### Participation Requirement
+
+Unlock Cavern of Corrosion: Path of Drifting
+
+### Event Details
+
+- During the Realm of the Strange event, get double rewards when you challenge and beat Cavern of Corrosion.
+
+- You will get **an additional set of rewards** on top of default drops after consuming an event double reward opportunity and Trailblaze Power.
+
+- During the event, the number of double reward opportunities is **limited.** The remaining usage count and maximum usage limit can be viewed in the "Realm of the Strange" event page.
+
+- The double reward count will not reset during the event. Be sure to schedule your time for this challenge accordingly, Trailblazers.
+
+-----
+
 # [Version 4.7 "Now, Lay Laughter to All Stars" Update Details](archive/1457.md)
 ## Version 4.7 Update
 ![Banner](https://sdk.hoyoverse.com/upload/ann/2026/10/18/50682d35df96c8e16fbb9e02c03cec02_5184262551051432376_transformed.png)
