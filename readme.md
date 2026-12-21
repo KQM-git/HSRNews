@@ -1,3 +1,27 @@
+# ["Traveler from the Film Reel" Mission Description](archive/1495.md)
+## "Traveler from the Film Reel" Mission Description
+![Banner](https://sdk.hoyoverse.com/upload/ann/2026/11/24/e1966e2128662f1b97f49bcce0421ede_3586525299830796835_transformed.png)
+
+The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly awaits your arrival...
+
+### Availability
+
+Permanently available after the Version 4.8 update
+
+### Unlock Requirement
+
+Trailblaze Level ≥ 21
+
+※ During Version 4.8, this content can be experienced in advance through the Finality's Vision function.
+
+※ It is recommended that Trailblazers complete the Trailblaze Mission "Planarcadia — Now, Lay Laughter to All Stars" before experiencing this content.
+
+### Mission Rewards
+
+![img](https://sdk.hoyoverse.com/upload/ann/2026/12/18/f2df45283d1a893f461e2d80a97424c8_5056015927679049329_transformed.png)
+
+-----
+
 # [Version 4.8 "Nameless Honor" Update](archive/1491.md)
 ## Nameless Honor Update
 ![Banner](https://sdk.hoyoverse.com/upload/ann/2026/11/20/74a32fd10ead777afbd3727ef0925874_3008578633211389964_transformed.png)
