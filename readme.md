@@ -182,30 +182,6 @@ Trailblaze Level ≥ 12 and have completed the Trailblaze Mission "Jarilo-VI —
 
 -----
 
-# [Realm of the Strange Event: Cavern Relic Drop Rate Doubled For a Limited Time](archive/1454.md)
-## Realm of the Strange Event Details
-![Banner](https://sdk.hoyoverse.com/upload/ann/2026/07/29/aa1f4ee17c0746bd46a8693d44d95188_4093594952177495535_transformed.png)
-
-### Event Period
-
-2026/12/11 04:00:00 (server) - 2026/12/23 03:59:00 (global)
-
-### Participation Requirement
-
-Unlock Cavern of Corrosion: Path of Drifting
-
-### Event Details
-
-- During the Realm of the Strange event, get double rewards when you challenge and beat Cavern of Corrosion.
-
-- You will get **an additional set of rewards** on top of default drops after consuming an event double reward opportunity and Trailblaze Power.
-
-- During the event, the number of double reward opportunities is **limited.** The remaining usage count and maximum usage limit can be viewed in the "Realm of the Strange" event page.
-
-- The double reward count will not reset during the event. Be sure to schedule your time for this challenge accordingly, Trailblazers.
-
------
-
 # [Version 4.7 "Now, Lay Laughter to All Stars" Update Details](archive/1457.md)
 ## Version 4.7 Update
 ![Banner](https://sdk.hoyoverse.com/upload/ann/2026/10/18/50682d35df96c8e16fbb9e02c03cec02_5184262551051432376_transformed.png)
@@ -719,52 +695,6 @@ To provide a better gaming experience, the Crew will constantly make adjustments
 - Fixes an issue where some Space Anchor names and descriptions were incorrect.
 
 - Fixes an issue where some map descriptions were incorrect.
-
------
-
-# [Relic Recon: Participate to get 5-star +15 Relics!](archive/1451.md)
-## "Relic Recon" Event Details
-![Banner](https://sdk.hoyoverse.com/upload/ann/2026/10/19/f0c08ece064db93c96de4582e8cbbfb0_8349460640681460300_transformed.png)
-
-A mysterious collection vault in the Herta Space Station has opened its doors to you, filled with countless chests containing wondrous items. If you could get your hands on a special access card...
-
-### Event Period
-
-After the Version 4.7 update — 2026/12/23 03:59:00 (global)
-
-### Event Requirement
-
-Trailblaze Level ≥ 21
-
-### Event Rewards
-
-![img](https://sdk.hoyoverse.com/upload/ann/2025/10/30/62966aecacc0158d5b543bf206302b14_1425685278596364175_transformed.png)
-
-### Event Details
-
-- Obtain up to **six 5-star +15 Relics for different slots, each with 4 initial Subsidiary Stats**, through the Relic Recon event.
-
-- Obtain "Access Cards" during the event by **completing a series of missions**.
-
-- Before using an "Access Card" to obtain a Relic, Trailblazers can **designate a character**. The system will then recommend suitable Planar Ornament and Cavern Relic Sets. Alternatively, Trailblazers can customize which Relic Sets they want to obtain.
-
-- Each "Access Card" can be used to open one box, which guarantees one **5-star +15 Relic with 4 initial Subsidiary Stats**.
-
-- Obtained Relics can be temporarily stored. You can store up to 1 Relic for each slot at a time, for a total of 6 Relics.
-
-- If you obtain a new Relic for a slot that already has a stored Relic, you can choose **whether to replace** it.
-
-- Stored Relics **can be equipped on characters**. During the event, these Relics will have a special locked status in the Inventory and cannot be unlocked. This special lock will convert to a normal lock after the event ends.
-
-- Opening a certain number of boxes will trigger a **"Guarantee" Box**. The Main Stat of the Relic from this box is **guaranteed to be** the **system-recommended Main Stat** for the designated character, and it will have **at least 2** effective Subsidiary Stats.
-
-- The "Guarantee" Box prioritizes offering Relics positions that **have not been offered by** the "Guarantee" Box before.
-
-### Special Notes
-
-- The selected character affects prompts such as Relic stat compatibility and rating. It also influences the Main/Subsidiary Stats of Relics from the "Guarantee" Box.
-
-- Changing the designated character or Relic set partway through the event will only affect the results of subsequent boxes. Any Relics already stored will be unaffected.
 
 -----
 
