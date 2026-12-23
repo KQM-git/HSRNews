@@ -450,6 +450,26 @@ Important Reminder: Trailblazers who link their accounts for the first time will
 
 -----
 
+# [Game Version 4.8 Optimization and Known Issues](archive/1530.md)
+## Game Version 4.8 Optimization and Known Issues
+
+
+Dear Trailblazers,
+
+To provide a better gaming experience, the Crew will constantly make adjustments and improve the game and fix known issues.
+
+### Game Updates and Improvements Overview
+
+■2026/12/23
+
+- Fixes an issue where, when using certain mobile devices, some content on the "Eidolon Resonance" interface displayed abnormally under specific circumstances.
+
+- Fixes an issue where, when using certain mobile devices with specific graphics settings, loading to enter the game could not proceed normally.
+
+- Fixes an issue where codes abnormally appeared in certain story dialogue text in the Trailblaze Mission "Planarcadia — Nothing Comes From Nothing."
+
+-----
+
 # ["Traveler from the Film Reel" Mission Description](archive/1495.md)
 ## "Traveler from the Film Reel" Mission Description
 ![Banner](https://sdk.hoyoverse.com/upload/ann/2026/11/24/e1966e2128662f1b97f49bcce0421ede_3586525299830796835_transformed.png)
