@@ -434,22 +434,6 @@ Fixes and optimizations in English include the following (they have no impact on
 
 -----
 
-# [Discord "Account Linking Check-In Event" Reminder](archive/1502.md)
-## Discord "Account Linking Check-In Event" Reminder
-![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/10/908595270fb0f379f3beaab2eeb8b386_2867094685869175493_transformed.png)
-
-Dear Trailblazers,
-
-With the release of Version 4.8 "Traveler from the Film Reel," the Discord "Account Linking Check-In" event has been updated with a brand-new batch of redemption codes!
-
-What are you waiting for? Head over to Discord to link your account and join the official Discord server to claim your rewards!
-
-[ Link account](https://act.hoyoverse.com/puzzle/hkrpg/pz_bsByyGSlD7/index.html?utm_source=ingame&utm_medium=announcement)
-
-Important Reminder: Trailblazers who link their accounts for the first time will also receive an extra 30 Stellar Jades.
-
------
-
 # [Game Version 4.8 Optimization and Known Issues](archive/1530.md)
 ## Game Version 4.8 Optimization and Known Issues
 
@@ -467,6 +451,22 @@ To provide a better gaming experience, the Crew will constantly make adjustments
 - Fixes an issue where, when using certain mobile devices with specific graphics settings, loading to enter the game could not proceed normally.
 
 - Fixes an issue where codes abnormally appeared in certain story dialogue text in the Trailblaze Mission "Planarcadia — Nothing Comes From Nothing."
+
+-----
+
+# [Discord "Account Linking Check-In Event" Reminder](archive/1502.md)
+## Discord "Account Linking Check-In Event" Reminder
+![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/10/908595270fb0f379f3beaab2eeb8b386_2867094685869175493_transformed.png)
+
+Dear Trailblazers,
+
+With the release of Version 4.8 "Traveler from the Film Reel," the Discord "Account Linking Check-In" event has been updated with a brand-new batch of redemption codes!
+
+What are you waiting for? Head over to Discord to link your account and join the official Discord server to claim your rewards!
+
+[ Link account](https://act.hoyoverse.com/puzzle/hkrpg/pz_bsByyGSlD7/index.html?utm_source=ingame&utm_medium=announcement)
+
+Important Reminder: Trailblazers who link their accounts for the first time will also receive an extra 30 Stellar Jades.
 
 -----
 
