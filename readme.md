@@ -444,6 +444,12 @@ To provide a better gaming experience, the Crew will constantly make adjustments
 
 ### Game Updates and Improvements Overview
 
+■2026/12/24
+
+- Fixes an issue where the game screen abnormally turned black when entering the map "ASC Center" through a shuttle under specific circumstances.
+
+- Fixes an issue where the game abnormally closed when using certain graphics settings on some Android devices.
+
 ■2026/12/23
 
 - Fixes an issue where, when using certain mobile devices, some content on the "Eidolon Resonance" interface displayed abnormally under specific circumstances.
