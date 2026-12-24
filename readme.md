@@ -454,6 +454,22 @@ To provide a better gaming experience, the Crew will constantly make adjustments
 
 -----
 
+# [Astral Theater Vol. 4 Event Music OST Officially Released](archive/1505.md)
+## Astral Theater Vol. 4 Event Music OST Officially Released
+![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/17/762dbfde3e7320815fe42ef885c37050_2259805432673322282_transformed.jpg)
+
+Hello, Trailblazers!
+
+Honkai: Star Rail's new event music album, Astral Theater Vol. 4, has officially launched!
+
+The album includes 31 original tracks created by the HOYO-MiX music team for Honkai: Star Rail.
+
+We welcome all Trailblazers to have a listen.
+
+[ Check it out](https://bfan.link/ast40124we)
+
+-----
+
 # [Discord "Account Linking Check-In Event" Reminder](archive/1502.md)
 ## Discord "Account Linking Check-In Event" Reminder
 ![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/10/908595270fb0f379f3beaab2eeb8b386_2867094685869175493_transformed.png)
