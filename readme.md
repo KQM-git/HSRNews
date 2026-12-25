@@ -444,6 +444,10 @@ To provide a better gaming experience, the Crew will constantly make adjustments
 
 ### Game Updates and Improvements Overview
 
+■2026/12/25
+
+- Fixes an issue where, when using certain mobile devices, some interfaces displayed abnormally after combat ended under specific circumstances.
+
 ■2026/12/24
 
 - Fixes an issue where the game screen abnormally turned black when entering the map "ASC Center" through a shuttle under specific circumstances.
