@@ -470,22 +470,6 @@ To provide a better gaming experience, the Crew will constantly make adjustments
 
 -----
 
-# [Astral Theater Vol. 4 Event Music OST Officially Released](archive/1505.md)
-## Astral Theater Vol. 4 Event Music OST Officially Released
-![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/17/762dbfde3e7320815fe42ef885c37050_2259805432673322282_transformed.jpg)
-
-Hello, Trailblazers!
-
-Honkai: Star Rail's new event music album, Astral Theater Vol. 4, has officially launched!
-
-The album includes 31 original tracks created by the HOYO-MiX music team for Honkai: Star Rail.
-
-We welcome all Trailblazers to have a listen.
-
-[ Check it out](https://bfan.link/ast40124we)
-
------
-
 # ["Traveler from the Film Reel" Mission Description](archive/1495.md)
 ## "Traveler from the Film Reel" Mission Description
 ![Banner](https://sdk.hoyoverse.com/upload/ann/2026/11/24/e1966e2128662f1b97f49bcce0421ede_3586525299830796835_transformed.png)
